@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grama Mart – Admin Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand">
+    <div class="logo" data-icon="store"></div>
+    <div><b>Grama Mart</b><small>Admin console</small></div>
+  </div>
+  <nav id="nav"></nav>
+</aside>
+
+<div class="main">
+  <header>
+    <button class="menu" id="menu" aria-label="Open menu"><span data-icon="menu"></span></button>
+    <div style="display:flex;align-items:center;gap:22px">
+      <button><span data-icon="store"></span>Shop</button>
+      <button class="bell" aria-label="Notifications"><span data-icon="bell"></span><span class="badge" id="badge">2</span></button>
+      <button><span class="avatar">O</span>Owner</button>
+    </div>
+  </header>
+
+  <main class="content">
+    <h1>Dashboard</h1>
+    <p class="sub">Live figures from orders, employees and incentives.</p>
+    <section class="stats" id="stats"></section>
+
+    <section class="card panel">
+      <h2>Sales, last 30 days</h2>
+      <div class="chart" id="salesChart"></div>
+    </section>
+
+    <section class="two">
+      <div class="card panel">
+        <h2>District-wise sales</h2><p>Last 90 days, referral-attributed orders</p>
+        <div class="chart" id="districtChart"></div>
+      </div>
+      <div class="card panel">
+        <h2>Village-wise sales (top 10)</h2><p>Last 90 days</p>
+        <div class="chart" id="villageChart"></div>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="tip" id="tip"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
